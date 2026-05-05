@@ -1,0 +1,28 @@
+.truthguard-highlight {
+  background: rgba(255, 77, 109, 0.2) !important;
+  border: 2px solid rgba(255, 77, 109, 0.5) !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+}
+
+.truthguard-tooltip {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #16161f;
+  border: 1px solid #2a2a3a;
+  border-radius: 12px;
+  padding: 1rem;
+  z-index: 999999;
+  font-family: 'Space Grotesk', sans-serif;
+  color: #f0f0f5;
+  font-size: 0.85rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  max-width: 280px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
